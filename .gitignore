@@ -1,0 +1,13 @@
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.tfplan
+
+# Helm-generated output (pipe through show_plan.py instead)
+*.yaml
+
+# Python
+__pycache__/
+*.pyc
+.terraform.lock.hcl
